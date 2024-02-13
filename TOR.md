@@ -1,1 +1,0 @@
-Diese Mod baut auf die Arbeit von anderen auf. Speziell auf die Mod [TheOtherRoles](https://github.com/TheOtherRolesAU/TheOtherRoles)
