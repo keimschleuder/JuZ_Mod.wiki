@@ -6,6 +6,6 @@ Falls ihr Bugs findet, öffnet ein [Issue](https://github.com/keimschleuder/JuZ_
 Falls ihr ein neues Feature wollt, eröffnet eine [Diskussion](https://github.com/keimschleuder/JuZ_Mod/discussions).
 Wenn 
 
-[Infos zu den Rollen](#de Rollen)
+[Infos zu den Rollen](Rollen)
 
 # Viel Spaß mit der Mod
